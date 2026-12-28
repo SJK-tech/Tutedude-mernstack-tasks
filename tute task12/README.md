@@ -1,0 +1,1 @@
+Simple html file with javascript to calculate compound interest, used math.pow for exponential values.

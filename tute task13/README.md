@@ -1,0 +1,1 @@
+Wrote a repetitive code (not allowed to use functions or loops yet) to check if the defined 3 numbers are even or odd

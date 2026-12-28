@@ -1,0 +1,1 @@
+Basic calculations (sum of digits, armstrong number, prime number/factors) using loops, if else, and functions
