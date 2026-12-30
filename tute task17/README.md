@@ -1,0 +1,1 @@
+Simple task to understand the function of "Promise" in Javascript, syntax includes return new promise under the required function with resolve and reject parameters, later defined in function. Then called using function name.then and .catch
