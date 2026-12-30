@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.hellocontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    padding: 30px 20px;
+    background-color: aliceblue;
+    box-shadow: 0 2px 4px #8ea1b2;
+    font-weight: 1000;
+}
+
+
+.colorscontainer{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    gap: 5rem;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.red, .green, .blue, .black{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #444;
+    padding: 50px 50px;
+    width: 150px;
+    cursor: pointer;
+}
+
+.inputcontainer{
+    display: flex;
+    gap: 1rem;
+    margin-top: 70px;
+    justify-content: center;
+}
+
+.inputcontainer input{
+    padding: 3px 10px;
+}
+
+.inputcontainer button{
+    padding: 3px 10px;
+}

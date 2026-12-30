@@ -1,0 +1,1 @@
+Implemented addeventlistener on click, used "textContent" for text swapping and ".style" properties for color changing 
