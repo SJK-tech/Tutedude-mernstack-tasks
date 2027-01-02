@@ -1,0 +1,37 @@
+
+*{
+  background-color: antiquewhite;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items:flex-start ;
+  margin: 50px;
+}
+
+.shoecontainer {
+   width: 70%;
+}
+
+.shoes {
+  
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10rem;
+}
+
+.shoe {
+  background-color: aliceblue;
+  border: 1px solid #444;
+  padding: 50px;
+}
+
+.cartcontainer {
+  padding: 70px;
+  border: 1px solid #444;
+  background-color: aliceblue;
+}
+
